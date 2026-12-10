@@ -1,0 +1,30 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+data/reports/
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and vector storage
+data/app.db
+data/chroma/
+data/uploads/
+data/*.db
+data/*.sqlite*
+
+# Logs and temporary files
+*.log
+.DS_Store
+
+data/backups/
